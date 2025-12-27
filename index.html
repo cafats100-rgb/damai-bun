@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>大麥角饅頭｜老麵包子饅頭（入口網站）</title>
+  <meta name="description" content="大麥角饅頭：72小時低溫老麵發酵、無糖無油、無添加。冷凍保存，想吃隨時蒸。7‑ELEVEN 賣貨便可下單。" />
+  <meta property="og:title" content="大麥角饅頭｜老麵包子饅頭" />
+  <meta property="og:description" content="72小時低溫老麵發酵｜無添加｜冷凍即食。" />
+  <meta property="og:type" content="website" />
+  <!-- 你可將下方 og:image 換成你的品牌封面圖網址 -->
+  <meta property="og:image" content="assets/og-cover.jpg" />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111826;
+      --card2:#0f172a;
+      --text:#e5e7eb;
+      --muted:#a3aab7;
+      --brand:#fbbf24;
+      --brand2:#fde68a;
+      --line:#243041;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 20px;
+      --max: 1120px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:var(--font);background:radial-gradient(1200px 600px at 20% 10%, rgba(251,191,36,.18), transparent 60%), radial-gradient(900px 500px at 80% 0%, rgba(253,230,138,.10), transparent 55%), var(--bg); color:var(--text);}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:26px 18px 70px;}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:50;background:rgba(11,15,20,.70);backdrop-filter: blur(10px);border-bottom:1px solid rgba(36,48,65,.6)}
+    .nav .wrap{padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px}
+    .logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg, rgba(251,191,36,.95), rgba(253,230,138,.75));box-shadow:var(--shadow)}
+    .navlinks{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+    .navlinks a{color:var(--muted);font-weight:600;font-size:14px}
+    .navlinks a:hover{color:var(--text)}
+
+    .hero{padding:34px 0 8px;}
+    .grid2{display:grid;grid-template-columns: 1fr 1fr;gap:18px;align-items:stretch}
+    @media (max-width: 920px){.grid2{grid-template-columns:1fr;}}
+
+    .card{background:linear-gradient(180deg, rgba(17,24,38,.95), rgba(15,23,42,.92));border:1px solid rgba(36,48,65,.75);border-radius:var(--radius);box-shadow:var(--shadow);min-height:360px;display:flex;flex-direction:column;justify-content:center}
+    .p24{padding:24px}
+    .tag{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.25);color:var(--brand2);font-weight:700;font-size:13px}
+    h1{margin:14px 0 10px;font-size:42px;line-height:1.1;letter-spacing:.2px}
+    @media (max-width: 520px){h1{font-size:34px}}
+    .lead{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 18px}
+    .ctaRow{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 14px;border-radius:14px;font-weight:800;border:1px solid rgba(36,48,65,.9);background:rgba(17,24,38,.55);color:var(--text)}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.primary{background:linear-gradient(135deg, rgba(251,191,36,.95), rgba(253,230,138,.85));border-color:rgba(253,230,138,.45);color:#10131a}
+    .btn.primary:hover{filter:saturate(1.05)}
+    .btn.small{padding:10px 12px;border-radius:12px;font-size:14px}
+
+    .heroMedia{display:grid;grid-template-rows: 1fr;}
+    .media{border-radius:var(--radius);overflow:hidden;position:relative;min-height:360px;border:1px solid rgba(36,48,65,.75);background:
+      radial-gradient(900px 500px at 20% 10%, rgba(251,191,36,.28), transparent 60%),
+      radial-gradient(800px 500px at 90% 15%, rgba(253,230,138,.16), transparent 55%),
+      rgba(17,24,38,.65);
+    }
+    .media .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(229,231,235,.65);font-weight:800;letter-spacing:.8px;text-align:center;padding:26px}
+    .media img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .section{padding:22px 0}
+    .section h2{font-size:22px;margin:0 0 12px}
+    .sub{color:var(--muted);margin:0 0 16px;line-height:1.6}
+
+    .kpi{display:grid;grid-template-columns: repeat(3, 1fr);gap:12px}
+    @media (max-width: 820px){.kpi{grid-template-columns:1fr;}}
+    .kpi .item{padding:16px;border-radius:18px;border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.35)}
+    .kpi .item b{display:block;font-size:16px;margin-bottom:4px}
+    .kpi .item span{color:var(--muted);font-size:14px;line-height:1.5}
+
+    .products{display:grid;grid-template-columns: repeat(3, 1fr);gap:12px}
+    @media (max-width: 980px){.products{grid-template-columns:1fr;}}
+    .prod{padding:18px;border-radius:18px;border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.35);display:grid;grid-template-columns: 140px 1fr;gap:14px;align-items:center}
+    @media (max-width:520px){.prod{grid-template-columns:1fr;}}
+    .thumb{height:110px;border-radius:14px;border:1px solid rgba(36,48,65,.75);background:rgba(15,23,42,.6);overflow:hidden}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .prod h3{margin:0 0 6px;font-size:18px}
+    .meta{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 10px}
+    .chips{display:flex;gap:8px;flex-wrap:wrap}
+    .chip{font-size:12px;color:var(--brand2);border:1px solid rgba(251,191,36,.25);background:rgba(251,191,36,.10);padding:6px 10px;border-radius:999px;font-weight:700}
+
+    .cols{display:grid;grid-template-columns: 1fr 1fr;gap:12px}
+    @media (max-width:920px){.cols{grid-template-columns:1fr;}}
+    .box{padding:18px;border-radius:18px;border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.35)}
+    .box h3{margin:0 0 10px;font-size:18px}
+    .list{margin:0;padding-left:18px;color:var(--muted);line-height:1.7}
+    .faq details{border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.30);border-radius:16px;padding:14px 16px;margin-bottom:10px}
+    .faq summary{cursor:pointer;font-weight:800}
+    .faq p{margin:10px 0 0;color:var(--muted);line-height:1.7}
+
+    .footer{padding:24px 0 0;color:var(--muted);font-size:13px;line-height:1.7}
+    .hr{height:1px;background:rgba(36,48,65,.75);margin:18px 0}
+    .mini{display:flex;gap:10px;flex-wrap:wrap}
+    .mini a{color:var(--muted);border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.25);padding:10px 12px;border-radius:12px;font-weight:700}
+    .mini a:hover{color:var(--text)}
+
+    .badge{display:inline-flex;gap:8px;align-items:center;color:#0b0f14;background:rgba(253,230,138,.95);padding:6px 10px;border-radius:999px;font-weight:900;font-size:12px}
+    .note{color:rgba(229,231,235,.70);font-size:13px;line-height:1.6}
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-size:14px;opacity:.9">大麥角饅頭</div>
+          <div style="font-size:12px;color:var(--muted);font-weight:700">老麵包子饅頭｜入口網站</div>
+        </div>
+      </div>
+      <div class="navlinks">
+        <a href="#products">口味&商品</a>
+        <a href="#how">怎麼吃</a>
+        <a href="#ship">購買&配送</a>
+        <a href="#faq">常見問題</a>
+        <a href="#contact">聯絡我們</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero grid2">
+      <div class="card p24">
+        <span class="tag">72 小時低溫老麵發酵｜無添加｜冷凍隨蒸</span>
+        <h1>忙也要吃一顆
+          <span style="color:var(--brand)">真的好吃</span>的饅頭</h1>
+        <p class="lead">大麥角饅頭用老麵慢慢養、慢慢發酵。
+          口感紮實回甘、越嚼越香。冷凍保存，早上不用想——打開冷凍庫就有早餐。</p>
+
+        <div class="ctaRow">
+          <a class="btn primary" href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">立即到 7‑ELEVEN 賣貨便下單</a>
+          <a class="btn" href="#products">先看口味</a>
+          <a class="btn" href="#contact">我要聯絡（團購／合作）</a>
+        </div>
+        <div style="margin-top:14px" class="note">
+          <span class="badge">主打</span>
+          <span>以「好吃」為第一原則，再把安心與工藝做到位。</span>
+        </div>
+      </div>
+
+      <div class="heroMedia">
+        <div class="media">
+          <!-- 封面圖：請把 cover.jpg 放在 index.html 同一個資料夾 -->
+          <img src="cover.jpg" alt="大麥角饅頭｜老麵饅頭" />
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE -->
+    <section class="section" id="value">
+      <h2>為什麼很多人吃過就回購？</h2>
+      <p class="sub">不是靠噱頭，是靠每天都能重複的「口感＋方便＋安心」。</p>
+      <div class="kpi">
+        <div class="item"><b>老麵慢發酵</b><span>72 小時低溫發酵，香氣更厚、口感更有層次。</span></div>
+        <div class="item"><b>冷凍也好吃</b><span>不必解凍，蒸幾分鐘就上桌；忙碌也能吃得像「自己準備的早餐」。</span></div>
+        <div class="item"><b>無添加更安心</b><span>不靠香精與添加物撐味道，把「原味」做出回甘的好吃。</span></div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section" id="products">
+      <h2>口味 & 熱門商品</h2>
+      <p class="sub">以下為入口頁展示（實際販售以賣貨便為準）。</p>
+
+      <div class="products">
+        <div class="prod">
+          <div class="thumb"><img src="五穀.jpg" alt="五穀饅頭"></div>
+          <div>
+            <h3>五穀饅頭（回購率最高）</h3>
+            <p class="meta">多種穀物自然香氣，一口就知道不一樣，紮實不乾、越嚼越香。</p>
+            <div class="chips"><span class="chip">回購款</span><span class="chip">穀香濃</span><span class="chip">日常首選</span></div>
+          </div>
+        </div>
+
+        <div class="prod">
+          <div class="thumb"><img src="原味.jpg" alt="原味饅頭"></div>
+          <div>
+            <h3>原味饅頭（最能吃出功夫）</h3>
+            <p class="meta">什麼都不加，反而最難做。老麵自然甜味，越嚼越香。</p>
+            <div class="chips"><span class="chip">經典款</span><span class="chip">老麵香</span><span class="chip">耐吃不膩</span></div>
+          </div>
+        </div>
+
+        <div class="prod">
+          <div class="thumb"><img src="起司.jpg" alt="起司饅頭"></div>
+          <div>
+            <h3>起司饅頭（孩子大人都愛）</h3>
+            <p class="meta">濃郁起司搭配老麵，蒸熱後香氣特別迷人。</p>
+            <div class="chips"><span class="chip">人氣款</span><span class="chip">濃郁</span><span class="chip">加熱更香</span></div>
+          </div>
+        </div>
+
+        <div class="prod">
+          <div class="thumb"><img src="黑糖.jpg" alt="黑糖饅頭"></div>
+          <div>
+            <h3>黑糖饅頭（自然甜、不膩口）</h3>
+            <p class="meta">溫潤黑糖香，甜而不膩，越吃越順口。</p>
+            <div class="chips"><span class="chip">微甜</span><span class="chip">耐吃</span><span class="chip">安心口味</span></div>
+          </div>
+        </div>
+
+        <div class="prod">
+          <div class="thumb"><img src="蔓越莓.jpg" alt="蔓越莓饅頭"></div>
+          <div>
+            <h3>蔓越莓饅頭（清爽果香）</h3>
+            <p class="meta">微酸果香平衡甜味，清爽不膩，女生最愛。</p>
+            <div class="chips"><span class="chip">清爽系</span><span class="chip">果香</span><span class="chip">人氣口味</span></div>
+          </div>
+        </div>
+
+        <div class="prod">
+          <div class="thumb"><img src="醬香肉包.jpg" alt="醬香肉包"></div>
+          <div>
+            <h3>醬香肉包（正餐系）</h3>
+            <p class="meta">醬香濃郁、內餡飽滿，一顆就很有滿足感。</p>
+            <div class="chips"><span class="chip">飽足感</span><span class="chip">正餐</span><span class="chip">人氣款</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ctaRow" style="margin-top:14px">
+        <a class="btn primary" href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">查看完整品項（賣貨便）</a>
+        <a class="btn" href="#how">看加熱方式</a>
+      </div>
+    </section>
+
+    <!-- SHIPPING -->
+    <section class="section" id="ship">
+      <h2>購買與配送</h2>
+      <p class="sub">入口網站的任務：讓你一秒找到最直接的購買方式。</p>
+      <div class="cols">
+        <div class="box">
+          <h3>7‑ELEVEN 賣貨便下單</h3>
+          <p class="meta">點下方按鈕進入你的官方賣場，選品項、結帳、指定取貨門市即可。</p>
+          <div class="ctaRow">
+            <a class="btn primary" href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">前往賣場下單</a>
+            <a class="btn" href="#faq">先看常見問題</a>
+          </div>
+          <p class="note" style="margin-top:10px">※ 實際到貨與取件規則以賣貨便頁面公告為準。</p>
+        </div>
+        <div class="box">
+          <h3>保存方式</h3>
+          <ul class="list">
+            <li>冷凍保存為主（建議）。</li>
+            <li>拆封後請盡快食用，避免反覆退冰影響口感。</li>
+            <li>若你有固定保存天數／製造日期標示規格，可放在此區塊。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="section" id="proof">
+      <h2>回購的人最常說什麼？</h2>
+      <p class="sub">你可以把客人留言/截圖整理後貼在這裡（入口網站非常加分）。</p>
+      <div class="cols">
+        <div class="box">
+          <h3>客人回饋（示例）</h3>
+          <ul class="list">
+            <li>「冷凍蒸一蒸就像現做的，太方便了。」</li>
+            <li>「原味很耐吃，越嚼越香。」</li>
+            <li>「不甜不膩，早餐吃很舒服。」</li>
+          </ul>
+          <p class="note">（這裡可換成你真實的聊天截圖或小紅書留言精選。）</p>
+        </div>
+        <div class="box">
+          <h3>品牌工藝（示例）</h3>
+          <ul class="list">
+            <li>老麵本體與發酵狀態照片</li>
+            <li>竹蒸籠蒸製過程照片</li>
+            <li>切面近拍與蒸氣短影片</li>
+          </ul>
+          <p class="note">（你先拍素材，我們團隊會幫你挑「最像品牌」的版本放上。）</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <h2>常見問題</h2>
+      <p class="sub">入口網站的重點：把買家卡住的疑問一次解決。</p>
+      <div class="faq">
+        <details open>
+          <summary>第一次買，建議從哪個口味開始？</summary>
+          <p>最保險：原味無糖老麵饅頭＋五穀雜糧。先確認你喜歡的口感，再加購甜口味（黑糖／芝麻／桂圓等）。</p>
+        </details>
+        <details>
+          <summary>冷凍饅頭會不會變乾？</summary>
+          <p>建議「不解凍直接蒸」，並確保蒸到熱透。想更穩：冷凍後切半再蒸，熱透更快、口感更均勻。</p>
+        </details>
+        <details>
+          <summary>我想團購／大量訂購可以嗎？</summary>
+          <p>可以。請到「聯絡我們」留下需求（品項、數量、希望到貨時間），我們會回覆可行方案。</p>
+        </details>
+        <details>
+          <summary>我怕被詐騙，怎麼確認是官方連結？</summary>
+          <p>請認明 7‑ELEVEN 賣貨便官方網域 myship.7-11.com.tw；不提供身分證號、銀行帳號等敏感個資給不明訊息。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>聯絡我們</h2>
+      <p class="sub">想合作、團購、或有任何口味問題，都可以直接找我們。</p>
+      <div class="cols">
+        <div class="box">
+          <h3>快速入口</h3>
+          <div class="mini">
+            <a href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">7-ELEVEN 賣貨便下單</a>
+            <a href="https://xhslink.com/m/6jwKWLy5JOj" target="_blank" rel="noopener">小紅書（看更多日常）</a>
+            <a href="https://www.instagram.com/tuabehkak/" target="_blank" rel="noopener">IG / Reels：@tuabehkak</a>
+            <a href="https://lin.ee/kk100kk100" target="_blank" rel="noopener">LINE 官方帳號（@kk100kk100）</a>
+          </div>
+          <div class="hr"></div>
+          <p class="note">你把社群連結貼進來後，這個入口網站就會變成「所有流量的總集合」。</p>
+        </div>
+        <div class="box">
+          <h3>店家資訊（請填入你的正式資料）</h3>
+          <ul class="list">
+            <li><b>品牌：</b>大麥角饅頭</li>
+            <li><b>所在地：</b>台中市西屯區寧漢三街16號</li>
+            <li><b>電話：</b>04-23160986／手機 0972-053-182</li>
+            <li><b>客服時間：</b>10:00–19:00（週一～週五）</li>
+            <li><b>Email：</b>cafats100@yahoo.com.tw</li>
+          </ul>
+          <p class="note">若你不想公開電話，可改成只放 LINE／表單。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="hr"></div>
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
+        <div>© <span id="y"></span> 大麥角饅頭｜入口型網站</div>
+        <div>關鍵字：老麵饅頭｜冷凍早餐｜無添加｜台中</div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
