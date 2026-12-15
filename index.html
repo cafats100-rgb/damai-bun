@@ -1,351 +1,715 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>大麥角饅頭｜老麵包子饅頭（入口網站）</title>
-  <meta name="description" content="大麥角饅頭：72小時低溫老麵發酵、無糖無油、無添加。冷凍保存，想吃隨時蒸。7‑ELEVEN 賣貨便可下單。" />
-  <meta property="og:title" content="大麥角饅頭｜老麵包子饅頭" />
-  <meta property="og:description" content="72小時低溫老麵發酵｜無添加｜冷凍即食。" />
-  <meta property="og:type" content="website" />
-  <!-- 你可將下方 og:image 換成你的品牌封面圖網址 -->
-  <meta property="og:image" content="assets/og-cover.jpg" />
-  <style>
-    :root{
-      --bg:#0b0f14;
-      --card:#111826;
-      --card2:#0f172a;
-      --text:#e5e7eb;
-      --muted:#a3aab7;
-      --brand:#fbbf24;
-      --brand2:#fde68a;
-      --line:#243041;
-      --shadow: 0 10px 30px rgba(0,0,0,.35);
-      --radius: 20px;
-      --max: 1120px;
-      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="大麥角饅頭在台中西屯製作老麵包子饅頭。查看商品、價格、早餐做法，透過 LINE 詢問預訂。">
+<title>大麥角饅頭｜台中西屯老麵包子饅頭</title>
+<style>
+:root{--paper:#fffaf1;--cream:#f8f1e5;--ink:#38271f;--muted:#67564a;--rust:#982f24;--line:#dfd0bc;--honey:#f4e2be;--serif:"Noto Serif CJK TC","Noto Serif TC",PMingLiU,serif;--sans:"Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:1rem/1.65 var(--sans)}body,h1,h2,h3,p,figure{margin:0}a{color:inherit}img{display:block;max-width:100%}img,video{height:auto}button{font:inherit;cursor:pointer}button:disabled{opacity:.55;cursor:default}[hidden]{display:none!important}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b65c31;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}main section[id],article[id],footer{scroll-margin-top:20px}
+.preview{background:var(--ink);color:#fff7e8;text-align:center;padding:.38rem 1rem;font-size:.82rem}header{background:var(--paper);border-bottom:1px solid var(--line)}.header{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding-block:.65rem}.brand{display:flex;align-items:center;min-width:0;text-decoration:none;gap:.7rem}.brand img{width:104px;max-height:62px;object-fit:contain;mix-blend-mode:multiply}.brand span{display:block;font-weight:700;font-size:.92rem;white-space:nowrap}nav{display:flex;align-items:center;gap:clamp(.8rem,2.5vw,2rem)}nav a{font-size:.94rem;text-decoration:none;white-space:nowrap}nav a:hover,.text-link:hover{color:var(--rust)}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.54rem 1rem;border:1px solid var(--rust);background:var(--rust);color:#fff;text-decoration:none;border-radius:7px;font-size:.94rem;font-weight:700;line-height:1.4;text-align:center}.button:hover{background:#7e231b}.button.secondary{background:transparent;color:var(--rust)}.button.secondary:hover{background:#f6e7d8}.label{font-size:.88rem;letter-spacing:.12em;color:var(--rust);font-weight:700}.muted{color:var(--muted)}.fine{font-size:.88rem;color:var(--muted)}.actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.text-link{text-underline-offset:.22em}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:495px;border-bottom:1px solid var(--line)}.hero-text{display:flex;flex-direction:column;justify-content:center;gap:1.05rem;padding:3rem clamp(1.5rem,4vw,4rem) 3rem max(24px,calc((100vw - 1120px)/2))}.hero h1{font:900 clamp(2.5rem,5vw,4.75rem)/1.2 var(--serif);letter-spacing:.025em}.hero p{max-width:28ch;color:var(--muted);font-size:1.05rem}.hero figure{position:relative;background:#e2d0b8}.hero figure>img{width:100%;height:100%;max-height:650px;object-fit:cover;object-position:center 55%}.hero figcaption{position:absolute;inset:auto 1rem 1rem auto;padding:.5rem .85rem;background:var(--paper);border-radius:8px;font-size:.9rem;font-weight:700}.quick{background:#f2e4ce;border-bottom:1px solid var(--line)}.quick .wrap{display:grid;grid-template-columns:repeat(3,1fr)}.quick a{padding:.75rem .4rem;text-align:center;text-decoration:none;font-size:.93rem}.quick a+a{border-left:1px solid var(--line)}.quick a:hover{background:#ead9be}
+.block{padding:clamp(2.6rem,6vw,5rem) 0}.block h2{font:900 clamp(1.8rem,3.9vw,3.1rem)/1.25 var(--serif);letter-spacing:.025em}.head{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.25rem}.head p{max-width:30ch}.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.product{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.product img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 54%;background:#ebdcc8}.product .content{display:flex;flex-direction:column;align-items:flex-start;gap:.38rem;padding:1rem;flex:1}.product h3{font-size:1.12rem;line-height:1.4}.product .desc{color:var(--muted);font-size:.94rem}.product .price{font-weight:800;color:var(--rust);margin-top:auto;padding-top:.25rem}.product .button{margin-top:.3rem}.product:target{outline:3px solid #bc7950;outline-offset:4px}.special{grid-column:auto;background:#f5e8d2;border-color:#d7b98b}.special .content{justify-content:center}.special-art{display:grid;place-items:center;aspect-ratio:4/3;background:#eddbb9;color:#7d3e27}.special-sign{font:800 3.5rem/1 var(--serif);border:1px solid #a97a59;border-radius:50%;width:4.6rem;height:4.6rem;display:grid;place-items:center}.market-note{margin-top:1rem}
+.watch{background:#422c22;color:var(--paper)}.watch .wrap,.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(1.7rem,6vw,5rem)}.watch .label{color:#f0c88d}.watch p:not(.label){color:#edddca}.watch .button.secondary{color:#fff3db;border-color:#e7c895}.watch .button.secondary:hover{background:#674939}.watch-copy>*+*{margin-top:.8rem}.watch-stage{background:#2c1d17;border:1px solid #735442;border-radius:15px;padding:.9rem;display:flex;justify-content:center}.watch video{display:block;width:min(100%,255px);aspect-ratio:9/16;border-radius:8px;background:#2c1d17;object-fit:contain}
+.breakfast{background:#f1e3cc}.breakfast .head{margin-bottom:1.8rem}.recipe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.recipe{display:flex;flex-direction:column;border:1px solid #d9c6ab;border-radius:12px;background:#fff9ee;padding:1.2rem;gap:.55rem}.recipe h3{font:800 1.35rem/1.35 var(--serif)}.recipe details{margin:.25rem 0;border-top:1px solid var(--line);padding-top:.5rem}.recipe summary{cursor:pointer;color:var(--rust);font-weight:700;padding:.25rem 0;min-height:44px;align-content:center}.recipe ol{margin:.1rem 0 .4rem;padding-left:1.4rem;color:var(--muted)}.recipe .text-link{margin-top:auto;font-weight:700}.guide{margin-top:1.05rem}.story img{width:100%;aspect-ratio:5/3;object-fit:cover;border-radius:12px}.story p+p,.story h2+p{margin-top:.7rem}.checkout{background:#f4e8d7;border-top:1px solid var(--line)}.listbox{padding:1.2rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.listbox h2{font-size:1.85rem}.listbox ul{padding-left:1.3rem}.listbox li{margin-block:.4rem}.listbox li button{margin-left:.5rem}.listbox textarea{display:block;width:100%;margin-top:.5rem}.status{min-height:1.5em;font-size:.89rem;color:var(--rust);margin-top:.45rem}.cart-actions{gap:.6rem;margin-top:.8rem}.shop-status{position:fixed;z-index:5;right:1rem;bottom:1rem;margin:0;max-width:calc(100% - 2rem);padding:.65rem .9rem;color:white;background:var(--ink);border-radius:8px;pointer-events:none}.shop-status:empty{display:none}
+footer{background:#38271f;color:#fff4e2;padding:2.2rem 0}footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}footer a{text-underline-offset:.23em}footer address{font-style:normal}footer .line-qr{display:flex;align-items:center;gap:.8rem;margin-top:.75rem}footer .line-qr img{width:104px;height:104px}footer .contacts{display:flex;gap:.35rem 1rem;flex-wrap:wrap}.footer-tag{color:#ebd6b9}
+.steam{display:inline-flex;gap:4px;width:25px;justify-content:center;vertical-align:middle;margin-right:3px}.steam i{display:block;width:4px;height:13px;border:solid #ad6546;border-width:0 0 0 2px;border-radius:50%;animation:rise 1.55s ease-out 2 both}.steam i:nth-child(2){animation-delay:.13s}.steam i:nth-child(3){animation-delay:.27s}@keyframes rise{0%{transform:translateY(4px);opacity:.22}55%{opacity:1}100%{transform:translateY(-3px);opacity:.7}}
+@media(max-width:790px){.header{flex-wrap:wrap;gap:.4rem 1rem}nav{order:3;flex-basis:100%;display:flex;justify-content:space-between;padding:.25rem 0;gap:.8rem;overflow-x:auto}nav a{min-height:42px;display:grid;align-items:center}.hero{min-height:365px}.hero-text{padding:1.75rem 1.15rem}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.recipe-grid{grid-template-columns:1fr}.head{display:block}.head p{margin-top:.45rem}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}.hero,.watch .wrap,.story .wrap,footer .wrap{grid-template-columns:1fr}.hero{min-height:0}.hero figure>img{height:244px}.hero h1{font-size:2.62rem}.hero-text{gap:.75rem}.quick a{font-size:.84rem}.products{gap:.65rem}.product .content{padding:.7rem}.product h3{font-size:1rem}.product .desc{font-size:.86rem}.product .button{width:100%;padding:.4rem .3rem;font-size:.88rem}.watch-copy{grid-row:1}.watch video{width:min(100%,235px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.steam i{animation:none}}
+.breakfast .breakfast-subtitle{font:800 clamp(1.24rem,2vw,1.55rem)/1.4 var(--serif);margin-bottom:.8rem}
+.breakfast .breakfast-steps{list-style:none;margin:.25rem 0 .3rem;padding:0}
+.breakfast .breakfast-steps li{display:grid;grid-template-columns:1.65rem minmax(0,1fr);align-items:start;gap:.55rem;padding:.55rem 0;border-top:1px solid var(--line)}
+.breakfast .breakfast-step-number{width:1.6rem;height:1.6rem;display:grid;place-items:center;border-radius:50%;background:var(--honey);color:var(--rust);font-size:.86rem;font-weight:700}
+.breakfast .breakfast-pairings{margin-top:1.6rem;padding-top:1.25rem;border-top:1px solid #d9c6ab}
+.breakfast .breakfast-source{width:fit-content;text-underline-offset:.2em}
+
+.breakfast h4{margin:0;font:800 1.16rem/1.35 var(--serif)}
+.breakfast .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.breakfast .breakfast-visual{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.1rem;align-items:start}
+.breakfast .breakfast-photos{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.breakfast .breakfast-photos>div{display:grid;grid-template-columns:1fr 1fr}
+.breakfast .breakfast-photos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.breakfast .breakfast-photos figcaption{display:flex;align-items:center;gap:.4rem 1rem;justify-content:space-between;flex-wrap:wrap;font-weight:700;padding:.7rem .9rem .2rem}
+.breakfast .breakfast-photos figcaption span{color:var(--muted);font-size:.85rem;font-weight:500}
+.breakfast .breakfast-photos>a{display:inline-block;margin:0 .9rem .7rem;color:var(--rust)}
+.breakfast .breakfast-methods{padding:.95rem 1rem .55rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.breakfast .breakfast-method{padding:.6rem 0 .15rem;border-top:1px solid var(--line)}
+.breakfast .breakfast-method p{color:var(--muted);margin-top:.25rem}
+.breakfast summary{display:list-item;min-height:44px;align-content:center;color:var(--rust);cursor:pointer;font-weight:700}
+.breakfast summary:focus-visible{outline-offset:2px}
+.breakfast .breakfast-flavor{overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.breakfast .breakfast-flavor-photo{display:block}
+.breakfast .breakfast-flavor img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 53%}
+.breakfast .breakfast-flavor-copy{padding:.65rem .85rem .8rem}
+.breakfast .breakfast-flavor-copy p{margin:.15rem 0 .2rem;color:var(--muted)}
+.breakfast .breakfast-steaming{border-top:1px solid var(--line);margin-top:1rem}
+.breakfast .breakfast-steaming p{color:var(--muted);margin-bottom:.65rem}
+@media(max-width:790px){.breakfast .breakfast-visual{grid-template-columns:1fr}.breakfast .breakfast-flavors{grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}}
+@media(max-width:440px){.breakfast .breakfast-flavor-copy{padding:.5rem}.breakfast .breakfast-flavor h4{font-size:1rem}.breakfast .breakfast-flavor-copy p{font-size:.88rem}.breakfast .breakfast-source{font-size:.82rem}}
+.news{background:#f4e7d2;border-bottom:1px solid var(--line)}
+.news .head{margin-bottom:1rem}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.news-card{min-width:0;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.news-card:first-child{grid-column:span 2}
+.news-card:only-child{grid-column:1/-1}.news-card.news-has-media:only-child{display:grid;grid-template-columns:1.25fr 1fr;align-items:center}
+.news-card img,.news-card video{display:block;width:100%;height:auto;max-height:460px;background:#efe0c8}
+.news-card img:not(.news-fallback){object-fit:contain}
+.news-card img.news-fallback{aspect-ratio:2/1;object-fit:cover;object-position:center 58%}
+.news-copy{padding:1.15rem}
+.news-copy h3{font:800 clamp(1.25rem,2.3vw,1.78rem)/1.35 var(--serif);margin:.25rem 0}
+.news-copy p{margin:.35rem 0}
+.news-copy .button{margin-top:.45rem}
+.news-event{color:var(--rust);font-weight:700;font-size:.9rem}
+#news-editor{margin-top:1.2rem;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1rem}
+#news-form,.news-dates{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:.65rem}
+#news-form label{display:block;font-weight:700;min-width:0}
+#news-form input,#news-form select,#news-form textarea{display:block;width:100%;margin-top:.2rem;padding:.45rem;font:inherit;color:var(--ink);border:1px solid var(--line);border-radius:5px;background:#fff}
+#news-form .news-wide{grid-column:1/-1}
+#news-status{color:var(--rust)}
+.news-edit-toggle{display:inline-block;border:1px solid currentColor;border-radius:5px;background:transparent;color:inherit;margin-left:.35rem;padding:.16rem .5rem}
+#news-editor-list li{margin:.4rem 0}
+#news-editor-list button{margin-inline-start:.6rem}
+@media(max-width:650px){.news-grid,.news-card.news-has-media:only-child{grid-template-columns:1fr}.news-card:first-child{grid-column:1}.news-card img.news-fallback{aspect-ratio:16/9}#news-form{grid-template-columns:1fr}}
+
+.hero-choices{position:absolute;right:10px;top:10px;display:flex;gap:5px}.hero-choices button{border:1px solid #dfd0bc;border-radius:5px;background:#fffaf1;color:#38271f;font-size:.85rem;padding:.4rem .65rem;min-height:36px}.hero-choices button[aria-pressed=true]{background:#38271f;color:white}.privacy{font-size:.9rem;margin-top:.65rem;color:#ebd6b9}.privacy summary{cursor:pointer}.privacy p{margin-top:.35rem}
+@media(max-width:440px){.breakfast .breakfast-flavors{grid-template-columns:1fr}.brand{gap:.35rem}.header{gap:.35rem}.brand img{width:94px}.brand span{font-size:.82rem}.hero-choices button{min-height:44px}.products .product .price{font-size:.95rem}}
+</style>
+<script id="brand-structured-data" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "大麥角饅頭",
+      "description": "大麥角饅頭在台中西屯製作老麵包子饅頭。查看商品、價格、早餐做法，透過 LINE 詢問預訂。",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "#store"
+      }
+    },
+    {
+      "@type": "Store",
+      "@id": "#store",
+      "name": "大麥角老麵包子饅頭",
+      "alternateName": "大麥角饅頭",
+      "description": "大麥角饅頭在台中西屯製作老麵包子饅頭。查看商品、價格、早餐做法，透過 LINE 詢問預訂。",
+      "telephone": "+886-4-2316-0986",
+      "email": "cafats100@yahoo.com.tw",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "西屯區",
+        "addressRegion": "台中市",
+        "addressCountry": "TW"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "name": "大麥角 LINE（kk100kk100）",
+          "url": "https://line.me/ti/p/6RtyBTWXWc",
+          "availableLanguage": "zh-Hant"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+886-972-053-182",
+          "email": "cafats100@yahoo.com.tw",
+          "availableLanguage": "zh-Hant"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@id": "#products"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "#products",
+      "name": "大麥角饅頭商品",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "itemListElement": [
+        {
+          "@id": "#offer-white"
+        },
+        {
+          "@id": "#offer-brown-sugar"
+        },
+        {
+          "@id": "#offer-grains"
+        },
+        {
+          "@id": "#offer-cranberry"
+        },
+        {
+          "@id": "#offer-cheese"
+        },
+        {
+          "@id": "#offer-taro"
+        },
+        {
+          "@id": "#offer-cacao"
+        },
+        {
+          "@id": "#offer-pork"
+        },
+        {
+          "@id": "#offer-red-bean"
+        },
+        {
+          "@id": "#offer-sesame"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "#white",
+      "name": "原味白饅頭",
+      "description": "清淡麥香，夾炒蛋剛好。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-white"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#brown-sugar",
+      "name": "手炒黑糖老麵饅頭",
+      "description": "黑糖香，搭一杯無糖茶。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-brown-sugar"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#grains",
+      "name": "五穀雜糧老麵饅頭",
+      "description": "吃得到穀物的嚼感。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-grains"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#cranberry",
+      "name": "蔓越莓老麵饅頭",
+      "description": "果粒酸甜，適合下午點心。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-cranberry"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#cheese",
+      "name": "起司老麵饅頭",
+      "description": "蒸熱後慢慢吃，嚐得到起司的鹹香。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-cheese"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#taro",
+      "name": "芋纖老麵饅頭",
+      "description": "芋香淡淡的，適合熱著吃。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-taro"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#cacao",
+      "name": "生可可豆老麵饅頭",
+      "description": "微甜可可香，下午配咖啡。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-cacao"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#pork",
+      "name": "老麵醬肉包",
+      "description": "全瘦肉內餡，吃得到手炒醬香。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-pork"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#red-bean",
+      "name": "老麵紅豆包",
+      "description": "粒炒紅豆，切開就看得見顆粒。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-red-bean"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "#sesame",
+      "name": "黑芝麻捲",
+      "description": "芝麻香，適合配茶。",
+      "brand": {
+        "@type": "Brand",
+        "name": "大麥角饅頭"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "包裝規格",
+          "value": "6 顆／袋"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "官網參考價",
+          "value": "NT$150／6 顆"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "供應與售價詢問",
+          "value": "https://line.me/ti/p/6RtyBTWXWc"
+        }
+      ],
+      "offers": {
+        "@id": "#offer-sesame"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-white",
+      "price": 90,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#white"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-brown-sugar",
+      "price": 90,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#brown-sugar"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-grains",
+      "price": 90,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#grains"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-cranberry",
+      "price": 150,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#cranberry"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-cheese",
+      "price": 150,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#cheese"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-taro",
+      "price": 150,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#taro"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-cacao",
+      "price": 150,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#cacao"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-pork",
+      "price": 150,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#pork"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-red-bean",
+      "price": 150,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#red-bean"
+      },
+      "description": "每袋 6 顆。實際供應、取貨與付款方式請向店家確認。"
+    },
+    {
+      "@type": "Offer",
+      "@id": "#offer-sesame",
+      "price": 150,
+      "priceCurrency": "TWD",
+      "url": "https://line.me/ti/p/6RtyBTWXWc",
+      "seller": {
+        "@id": "#store"
+      },
+      "itemOffered": {
+        "@id": "#sesame"
+      },
+      "description": "每袋 6 顆。實際供應請向店家確認。"
     }
-    *{box-sizing:border-box}
-    body{margin:0;font-family:var(--font);background:radial-gradient(1200px 600px at 20% 10%, rgba(251,191,36,.18), transparent 60%), radial-gradient(900px 500px at 80% 0%, rgba(253,230,138,.10), transparent 55%), var(--bg); color:var(--text);}
-    a{color:inherit;text-decoration:none}
-    .wrap{max-width:var(--max);margin:0 auto;padding:26px 18px 70px;}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:50;background:rgba(11,15,20,.70);backdrop-filter: blur(10px);border-bottom:1px solid rgba(36,48,65,.6)}
-    .nav .wrap{padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px}
-    .logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg, rgba(251,191,36,.95), rgba(253,230,138,.75));box-shadow:var(--shadow)}
-    .navlinks{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
-    .navlinks a{color:var(--muted);font-weight:600;font-size:14px}
-    .navlinks a:hover{color:var(--text)}
-
-    .hero{padding:34px 0 8px;}
-    .grid2{display:grid;grid-template-columns: 1fr 1fr;gap:18px;align-items:stretch}
-    @media (max-width: 920px){.grid2{grid-template-columns:1fr;}}
-
-    .card{background:linear-gradient(180deg, rgba(17,24,38,.95), rgba(15,23,42,.92));border:1px solid rgba(36,48,65,.75);border-radius:var(--radius);box-shadow:var(--shadow);min-height:360px;display:flex;flex-direction:column;justify-content:center}
-    .p24{padding:24px}
-    .tag{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.25);color:var(--brand2);font-weight:700;font-size:13px}
-    h1{margin:14px 0 10px;font-size:42px;line-height:1.1;letter-spacing:.2px}
-    @media (max-width: 520px){h1{font-size:34px}}
-    .lead{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 18px}
-    .ctaRow{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 14px;border-radius:14px;font-weight:800;border:1px solid rgba(36,48,65,.9);background:rgba(17,24,38,.55);color:var(--text)}
-    .btn:hover{transform:translateY(-1px)}
-    .btn.primary{background:linear-gradient(135deg, rgba(251,191,36,.95), rgba(253,230,138,.85));border-color:rgba(253,230,138,.45);color:#10131a}
-    .btn.primary:hover{filter:saturate(1.05)}
-    .btn.small{padding:10px 12px;border-radius:12px;font-size:14px}
-
-    .heroMedia{display:grid;grid-template-rows: 1fr;}
-    .media{border-radius:var(--radius);overflow:hidden;position:relative;min-height:360px;border:1px solid rgba(36,48,65,.75);background:
-      radial-gradient(900px 500px at 20% 10%, rgba(251,191,36,.28), transparent 60%),
-      radial-gradient(800px 500px at 90% 15%, rgba(253,230,138,.16), transparent 55%),
-      rgba(17,24,38,.65);
-    }
-    .media .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(229,231,235,.65);font-weight:800;letter-spacing:.8px;text-align:center;padding:26px}
-    .media img{width:100%;height:100%;object-fit:cover;display:block}
-
-    .section{padding:22px 0}
-    .section h2{font-size:22px;margin:0 0 12px}
-    .sub{color:var(--muted);margin:0 0 16px;line-height:1.6}
-
-    .kpi{display:grid;grid-template-columns: repeat(3, 1fr);gap:12px}
-    @media (max-width: 820px){.kpi{grid-template-columns:1fr;}}
-    .kpi .item{padding:16px;border-radius:18px;border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.35)}
-    .kpi .item b{display:block;font-size:16px;margin-bottom:4px}
-    .kpi .item span{color:var(--muted);font-size:14px;line-height:1.5}
-
-    .products{display:grid;grid-template-columns: repeat(3, 1fr);gap:12px}
-    @media (max-width: 980px){.products{grid-template-columns:1fr;}}
-    .prod{padding:18px;border-radius:18px;border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.35);display:grid;grid-template-columns: 140px 1fr;gap:14px;align-items:center}
-    @media (max-width:520px){.prod{grid-template-columns:1fr;}}
-    .thumb{height:110px;border-radius:14px;border:1px solid rgba(36,48,65,.75);background:rgba(15,23,42,.6);overflow:hidden}
-    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-    .prod h3{margin:0 0 6px;font-size:18px}
-    .meta{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 10px}
-    .chips{display:flex;gap:8px;flex-wrap:wrap}
-    .chip{font-size:12px;color:var(--brand2);border:1px solid rgba(251,191,36,.25);background:rgba(251,191,36,.10);padding:6px 10px;border-radius:999px;font-weight:700}
-
-    .cols{display:grid;grid-template-columns: 1fr 1fr;gap:12px}
-    @media (max-width:920px){.cols{grid-template-columns:1fr;}}
-    .box{padding:18px;border-radius:18px;border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.35)}
-    .box h3{margin:0 0 10px;font-size:18px}
-    .list{margin:0;padding-left:18px;color:var(--muted);line-height:1.7}
-    .faq details{border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.30);border-radius:16px;padding:14px 16px;margin-bottom:10px}
-    .faq summary{cursor:pointer;font-weight:800}
-    .faq p{margin:10px 0 0;color:var(--muted);line-height:1.7}
-
-    .footer{padding:24px 0 0;color:var(--muted);font-size:13px;line-height:1.7}
-    .hr{height:1px;background:rgba(36,48,65,.75);margin:18px 0}
-    .mini{display:flex;gap:10px;flex-wrap:wrap}
-    .mini a{color:var(--muted);border:1px solid rgba(36,48,65,.75);background:rgba(17,24,38,.25);padding:10px 12px;border-radius:12px;font-weight:700}
-    .mini a:hover{color:var(--text)}
-
-    .badge{display:inline-flex;gap:8px;align-items:center;color:#0b0f14;background:rgba(253,230,138,.95);padding:6px 10px;border-radius:999px;font-weight:900;font-size:12px}
-    .note{color:rgba(229,231,235,.70);font-size:13px;line-height:1.6}
-  </style>
+  ]
+}
+</script>
+<meta name="theme-color" content="#fffaf1">
+<link rel="icon" href="assets/89d27b306722a6da.png" type="image/png">
 </head>
-<body>
-  <div class="nav">
-    <div class="wrap">
-      <div class="brand">
-        <div class="logo" aria-hidden="true"></div>
-        <div>
-          <div style="font-size:14px;opacity:.9">大麥角饅頭</div>
-          <div style="font-size:12px;color:var(--muted);font-weight:700">老麵包子饅頭｜入口網站</div>
-        </div>
-      </div>
-      <div class="navlinks">
-        <a href="#products">口味&商品</a>
-        <a href="#how">怎麼吃</a>
-        <a href="#ship">購買&配送</a>
-        <a href="#faq">常見問題</a>
-        <a href="#contact">聯絡我們</a>
-      </div>
+<body id="top">
+
+<header><div class="wrap header">
+<a class="brand" href="#top"><img src="assets/89d27b306722a6da.png" alt="大麥角品牌標誌"><span>老麵包子饅頭</span></a>
+<nav aria-label="網站導覽"><a href="#products">商品</a><a href="#videos">品牌影片</a><a href="#breakfast">早餐食譜</a><a href="#help">聯絡</a></nav>
+<a href="#buying-list" id="cart-count" class="button secondary">清單（0）</a>
+</div></header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-text"><p class="label">台中西屯・老麵包子饅頭</p><h1 id="hero-title">老麵慢慢發，<br>早餐不用趕。</h1><p>冷凍庫備一袋白饅頭。早上蒸一顆、夾一顆蛋，出門前就有一份熱早餐。</p>
+<div class="actions"><a href="https://line.me/ti/p/6RtyBTWXWc" class="button" rel="noopener noreferrer" target="_blank">LINE 預訂詢問</a><a href="#breakfast" class="button secondary">看 10 分鐘早餐</a></div></div>
+<figure><img src="assets/c79b56d47c559528.jpg" alt="大麥角原味白饅頭實拍"><figcaption id="hero-caption">原味白饅頭　NT$90／6 顆</figcaption><div class="hero-choices" aria-label="首頁商品照片"><button type="button" data-hero="0" aria-pressed="true">原味</button><button type="button" data-hero="1" aria-pressed="false">黑糖</button><button type="button" data-hero="2" aria-pressed="false">起司</button></div></figure>
+</section>
+<div class="quick"><div class="wrap"><a href="#videos">看手撕饅頭</a><a href="#breakfast"><span class="steam" aria-hidden="true"><i></i><i></i><i></i></span>冷凍直接蒸</a><a href="#products">看全部商品</a></div></div>
+
+<section id="products" class="block"><div class="wrap">
+<div class="head"><h2>挑一袋回家慢慢吃</h2><p class="muted">早餐從原味開始，想吃鹹的就挑一袋醬肉包。</p></div>
+<div class="products"><article class="product" id="white" data-price="90"><img src="assets/c79b56d47c559528.jpg" alt="原味白饅頭" loading="lazy"><div class="content"><h3>原味白饅頭</h3><p class="desc">清淡麥香，夾炒蛋剛好。</p><p class="price">NT$90／6 顆</p><button class="button" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="brown-sugar" data-price="90"><img src="assets/591af46e1bf3a1d1.jpg" alt="手炒黑糖老麵饅頭" loading="lazy"><div class="content"><h3>手炒黑糖老麵饅頭</h3><p class="desc">黑糖香，搭一杯無糖茶。</p><p class="price">NT$90／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="grains" data-price="90"><img src="assets/c03666c62a655848.jpg" alt="五穀雜糧老麵饅頭" loading="lazy"><div class="content"><h3>五穀雜糧老麵饅頭</h3><p class="desc">吃得到穀物的嚼感。</p><p class="price">NT$90／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="cranberry" data-price="150"><img src="assets/303a048daa7fc1cc.jpg" alt="蔓越莓老麵饅頭" loading="lazy"><div class="content"><h3>蔓越莓老麵饅頭</h3><p class="desc">果粒酸甜，適合下午點心。</p><p class="price">NT$150／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="cheese" data-price="150"><img src="assets/32da59379a9c5213.jpg" alt="起司老麵饅頭" loading="lazy"><div class="content"><h3>起司老麵饅頭</h3><p class="desc">蒸熱後慢慢吃，嚐得到起司的鹹香。</p><p class="price">NT$150／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="taro" data-price="150"><img src="assets/22774cc0e730892e.jpg" alt="芋纖老麵饅頭" loading="lazy"><div class="content"><h3>芋纖老麵饅頭</h3><p class="desc">芋香淡淡的，適合熱著吃。</p><p class="price">NT$150／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="sesame" data-price="150"><img src="assets/d1003d787c774d22.jpg" alt="黑芝麻捲" loading="lazy"><div class="content"><h3>黑芝麻捲</h3><p class="desc">芝麻香，適合配茶。</p><p class="price">NT$150／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="cacao" data-price="150"><img src="assets/db30b9849d0c0fce.jpg" alt="生可可豆老麵饅頭" loading="lazy"><div class="content"><h3>生可可豆老麵饅頭</h3><p class="desc">微甜可可香，下午配咖啡。</p><p class="price">NT$150／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="pork" data-price="150"><img src="assets/318d82d0d1ada4ea.jpg" alt="老麵醬肉包" loading="lazy"><div class="content"><h3>老麵醬肉包</h3><p class="desc">全瘦肉內餡，吃得到手炒醬香。</p><p class="price">NT$150／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+<article class="product" id="red-bean" data-price="150"><img src="assets/e188f4246187e06f.webp" alt="老麵紅豆包" loading="lazy"><div class="content"><h3>老麵紅豆包</h3><p class="desc">粒炒紅豆，切開就看得見顆粒。</p><p class="price">NT$150／6 顆</p><button class="button secondary" type="button" data-add>加入購買清單</button></div></article>
+
+</div>
+<p class="fine market-note">每袋 6 顆。實際供應、預訂、取貨與付款方式請以店家 LINE 回覆為準。</p>
+</div></section>
+<section id="videos" class="block watch"><div class="wrap">
+<div class="watch-stage"><video controls playsinline preload="none" width="540" height="960" poster="assets/f9c2e0d3149f5617.webp" aria-label="大麥角手撕白饅頭，9 秒短片"><source src="assets/7b0966c6575504bb.mp4" type="video/mp4">瀏覽器無法播放此短片。</video></div>
+<div class="watch-copy"><p class="label">大麥角短片</p><h2>撕開一顆，<br>看看裡面的麵層。</h2><p>老闆出鏡，9 秒看原味白饅頭撕開的樣子。</p><div class="actions"><a class="button secondary" href="#white">看原味白饅頭</a><a class="text-link" href="#breakfast">看白饅頭怎麼搭早餐</a></div></div>
+</div></section>
+<section id="breakfast" class="block breakfast" aria-labelledby="breakfast-title"><div class="wrap">
+  <div class="head"><div><p class="label">十分鐘的早餐，滿分的媽媽</p><h2 id="breakfast-title">明天早上，就這樣吃。</h2></div></div>
+  <div class="breakfast-visual" id="breakfast-originals">
+    <figure class="breakfast-photos">
+      <div><img src="assets/dc27ad020158fbcc.webp" width="540" height="540" loading="lazy" alt="大麥角原味白饅頭放在盤上"><img src="assets/f56a5bd893a021b2.webp" width="540" height="540" loading="lazy" alt="雙手將白饅頭撕開，露出裡面的麵層"></div>
+      <figcaption>從一顆白饅頭開始<span>大麥角短片畫面</span></figcaption>
+      <a class="text-link" href="#white">看原味白饅頭</a>
+    </figure>
+    <div class="breakfast-methods">
+      <h3 class="breakfast-subtitle">大麥角的早餐做法</h3>
+      <article class="breakfast-method">
+  <h4>煎香白饅頭夾炒蛋</h4><p>白饅頭撕半煎香，再夾炒蛋。</p>
+  <details><summary>看做法<span class="sr-only">（煎香白饅頭夾炒蛋）</span></summary><ol class="breakfast-steps">
+          <li><span class="breakfast-step-number" aria-hidden="true">1</span><span>冷凍白饅頭放進電鍋，蒸到透。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">2</span><span>蒸饅頭時，兩顆蛋加少許鹽炒熟。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">3</span><span>把饅頭撕成兩半，撕開的那面朝下，小火煎香。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">4</span><span>夾入炒蛋，趁熱吃，也可以裝袋帶出門。</span></li>
+        </ol></details>
+</article><article class="breakfast-method">
+  <h4>高麗菜蛋・火腿起司饅頭</h4><p>蛋菜和饅頭一起煎，翻面夾火腿起司。</p>
+  <details><summary>看做法<span class="sr-only">（高麗菜蛋・火腿起司饅頭）</span></summary><ol class="breakfast-steps">
+          <li><span class="breakfast-step-number" aria-hidden="true">1</span><span>高麗菜切絲，和蛋液拌勻。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">2</span><span>先把火腿煎香，取出備用。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">3</span><span>蛋菜倒進鍋裡，放上饅頭厚片，一起煎到蛋凝固。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">4</span><span>整片翻面，放上火腿和起司，對折出鍋。</span></li>
+        </ol></details>
+</article><article class="breakfast-method">
+  <h4>外焦裡嫩的煎饅頭片</h4><p>厚切饅頭先沾水，再裹蛋煎金黃。</p>
+  <details><summary>看做法<span class="sr-only">（外焦裡嫩的煎饅頭片）</span></summary><ol class="breakfast-steps">
+          <li><span class="breakfast-step-number" aria-hidden="true">1</span><span>饅頭切成約 1.5–2 公分的厚片。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">2</span><span>清水加少許鹽，另一碗打散雞蛋。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">3</span><span>饅頭片快速沾一下鹽水，再裹蛋液。</span></li>
+          <li><span class="breakfast-step-number" aria-hidden="true">4</span><span>鍋裡放少量油，用小火煎到兩面金黃、蛋液熟透。</span></li>
+        </ol></details>
+</article>
     </div>
   </div>
+  <div class="breakfast-series breakfast-pairings" id="breakfast-pairings">
+    <h3 class="breakfast-subtitle">其他口味，怎麼搭？</h3>
+    <div class="recipe-grid breakfast-flavors"><article class="breakfast-flavor">
+  <a class="breakfast-flavor-photo" href="#cheese"><img src="assets/32da59379a9c5213.jpg" alt="看起司饅頭商品" loading="lazy"></a>
+  <div class="breakfast-flavor-copy"><h4>起司饅頭</h4><p>夾蔥花蛋</p>
+  <a class="breakfast-source fine" href="https://icook.tw/recipes/96217" target="_blank" rel="noopener noreferrer" title="愛料理・VivienCheng">參考食譜<span class="sr-only">（起司饅頭）</span></a></div>
+</article><article class="breakfast-flavor">
+  <a class="breakfast-flavor-photo" href="#brown-sugar"><img src="assets/591af46e1bf3a1d1.jpg" alt="看黑糖饅頭商品" loading="lazy"></a>
+  <div class="breakfast-flavor-copy"><h4>黑糖饅頭</h4><p>夾起司蛋</p>
+  <a class="breakfast-source fine" href="https://icook.tw/recipes/46236" target="_blank" rel="noopener noreferrer" title="愛料理・Sweet Betty 西點沙龍">參考食譜<span class="sr-only">（黑糖饅頭）</span></a></div>
+</article><article class="breakfast-flavor">
+  <a class="breakfast-flavor-photo" href="#grains"><img src="assets/c03666c62a655848.jpg" alt="看五穀饅頭商品" loading="lazy"></a>
+  <div class="breakfast-flavor-copy"><h4>五穀饅頭</h4><p>切片煎香，抹鮪魚</p>
+  <a class="breakfast-source fine" href="https://icook.tw/recipes/351077/" target="_blank" rel="noopener noreferrer" title="愛料理・阿嘟的廚房">參考食譜<span class="sr-only">（五穀饅頭）</span></a></div>
+</article></div>
+  </div>
+  <details class="breakfast-steaming"><summary>冷凍饅頭怎麼蒸？</summary><p>不用先解凍。電鍋或蒸籠約 8–10 分鐘，依設備和大小調整到蒸透。</p></details>
+</div></section>
+<section id="story" class="block story"><div class="wrap"><img src="assets/b2548771f389de83.jpg" loading="lazy" alt="大麥角製作使用的蒸籠"><div><p class="label">做饅頭的人</p><h2>從小時候的麵香，<br>做到今天的蒸籠。</h2><p class="muted">小時候吃的饅頭，撕開就有麵香，嚼久了還會回甘。我們在台中西屯用老麵慢發酵，想把那個熟悉的味道做回來。</p></div></div></section>
 
-  <main class="wrap">
-    <!-- HERO -->
-    <section class="hero grid2">
-      <div class="card p24">
-        <span class="tag">72 小時低溫老麵發酵｜無添加｜冷凍隨蒸</span>
-        <h1>忙也要吃一顆
-          <span style="color:var(--brand)">真的好吃</span>的饅頭</h1>
-        <p class="lead">大麥角饅頭用老麵慢慢養、慢慢發酵。
-          口感紮實回甘、越嚼越香。冷凍保存，早上不用想——打開冷凍庫就有早餐。</p>
+<section id="buying-list" class="checkout block"><div class="wrap"><div class="listbox">
+<h2>購買清單</h2><p class="muted">先選擇口味與袋數，複製購買清單，再到 LINE 貼上訊息詢問店家。此清單不會自動送出訂單或扣款。</p><p id="empty" class="fine">還沒有選商品。</p><ul id="selection"></ul><p id="subtotal" hidden></p>
+<div class="actions cart-actions"><button id="copy-list" type="button" class="button secondary" disabled>複製清單</button><a href="https://line.me/ti/p/6RtyBTWXWc" class="button" rel="noopener noreferrer" target="_blank">開啟 LINE 聯絡店家</a></div>
+<p id="status" class="status" role="status"></p><textarea id="manual-copy" aria-label="可複製的購買清單" readonly hidden></textarea>
+</div></div></section>
+</main>
+<footer id="help"><div class="wrap"><div><strong>大麥角老麵包子饅頭</strong><address>台中市西屯區（取貨地點請先向店家確認）</address><p class="footer-tag">老麵慢發酵・LINE 預訂詢問</p><details class="privacy"><summary>購買須知與隱私</summary><p>此網站的購買清單只暫存在目前頁面，不會自動送出訂單、收取款項或要求填寫個人資料。請透過 LINE 與店家確認供應、取貨、付款及其他交易條件；使用外部服務時適用該服務的隱私規則。</p></details></div>
+<div><strong>聯絡大麥角</strong><div class="contacts"><a href="https://line.me/ti/p/6RtyBTWXWc" target="_blank" rel="noopener noreferrer">加 LINE 聯絡（kk100kk100）</a><a href="tel:+886423160986">04-2316-0986</a><a href="tel:+886972053182">0972-053-182</a><a href="mailto:cafats100@yahoo.com.tw" aria-label="寄信給大麥角：cafats100@yahoo.com.tw">cafats100@yahoo.com.tw</a></div><div class="line-qr"><a href="https://line.me/ti/p/6RtyBTWXWc" target="_blank" rel="noopener noreferrer"><img src="assets/line-reservation-qr.png" width="104" height="104" loading="lazy" alt="掃描 QR Code 加入大麥角 LINE"></a><span>掃描 QR Code<br>LINE 預訂詢問</span></div></div></div></footer>
+<p class="shop-status" id="shop-status" role="status"></p>
 
-        <div class="ctaRow">
-          <a class="btn primary" href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">立即到 7‑ELEVEN 賣貨便下單</a>
-          <a class="btn" href="#products">先看口味</a>
-          <a class="btn" href="#contact">我要聯絡（團購／合作）</a>
-        </div>
-        <div style="margin-top:14px" class="note">
-          <span class="badge">主打</span>
-          <span>以「好吃」為第一原則，再把安心與工藝做到位。</span>
-        </div>
-      </div>
+<script>
+const selected = new Map();
+const list = document.querySelector("#selection");
+const status = document.querySelector("#status");
+const cart = document.querySelector("#cart-count");
+const copy = document.querySelector("#copy-list");
+const subtotal = document.querySelector("#subtotal");
+const shopStatus = document.querySelector("#shop-status");
+const manualCopy = document.querySelector("#manual-copy");
+const money = new Intl.NumberFormat("zh-TW", {maximumFractionDigits: 0});
+let feedbackTimer;
 
-      <div class="heroMedia">
-        <div class="media">
-          <!-- 封面圖：請把 cover.jpg 放在 index.html 同一個資料夾 -->
-          <img src="cover.jpg" alt="大麥角饅頭｜老麵饅頭" />
-        </div>
-      </div>
-    </section>
+function renderList() {
+  list.replaceChildren();
+  let count = 0;
+  let amount = 0;
+  for (const [product, quantity] of selected) {
+    const name = product.querySelector("h3").textContent;
+    const price = Number(product.dataset.price);
+    count += quantity;
+    amount += price * quantity;
+    const row = document.createElement("li");
+    row.textContent = name + " × " + quantity + " 袋";
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.textContent = "減一袋";
+    remove.setAttribute("aria-label", name + "減一袋");
+    remove.addEventListener("click", () => update(product, -1));
+    row.append(remove);
+    list.append(row);
+  }
+  cart.textContent = "清單（" + count + "）";
+  copy.disabled = count === 0;
+  document.querySelector("#empty").hidden = count > 0;
+  subtotal.hidden = count === 0;
+  subtotal.textContent = "參考商品小計 NT$" + money.format(amount) + "（未含其他費用）";
+  manualCopy.hidden = true;
+  manualCopy.value = "";
+}
 
-    <!-- VALUE -->
-    <section class="section" id="value">
-      <h2>為什麼很多人吃過就回購？</h2>
-      <p class="sub">不是靠噱頭，是靠每天都能重複的「口感＋方便＋安心」。</p>
-      <div class="kpi">
-        <div class="item"><b>老麵慢發酵</b><span>72 小時低溫發酵，香氣更厚、口感更有層次。</span></div>
-        <div class="item"><b>冷凍也好吃</b><span>不必解凍，蒸幾分鐘就上桌；忙碌也能吃得像「自己準備的早餐」。</span></div>
-        <div class="item"><b>無添加更安心</b><span>不靠香精與添加物撐味道，把「原味」做出回甘的好吃。</span></div>
-      </div>
-    </section>
+function update(product, change) {
+  const quantity = (selected.get(product) || 0) + change;
+  if (quantity > 0) selected.set(product, quantity);
+  else selected.delete(product);
+  status.textContent = "";
+  renderList();
+  if (change > 0) {
+    shopStatus.textContent = "已加入 " + product.querySelector("h3").textContent + "，共 " + quantity + " 袋";
+    clearTimeout(feedbackTimer);
+    feedbackTimer = setTimeout(() => { shopStatus.textContent = ""; }, 2200);
+  }
+}
 
-    <!-- PRODUCTS -->
-    <section class="section" id="products">
-      <h2>口味 & 熱門商品</h2>
-      <p class="sub">以下為入口頁展示（實際販售以賣貨便為準）。</p>
+document.querySelectorAll("[data-add]").forEach(button => {
+  button.addEventListener("click", () => update(button.closest(".product"), 1));
+});
 
-      <div class="products">
-        <div class="prod">
-          <div class="thumb"><img src="五穀.jpg" alt="五穀饅頭"></div>
-          <div>
-            <h3>五穀饅頭（回購率最高）</h3>
-            <p class="meta">多種穀物自然香氣，一口就知道不一樣，紮實不乾、越嚼越香。</p>
-            <div class="chips"><span class="chip">回購款</span><span class="chip">穀香濃</span><span class="chip">日常首選</span></div>
-          </div>
-        </div>
+copy.addEventListener("click", async () => {
+  const lines = [...selected].map(([product, quantity]) =>
+    product.querySelector("h3").textContent + " × " + quantity + " 袋"
+  );
+  const value = "您好，我想詢問以下商品：\n" + lines.join("\n");
+  try {
+    await navigator.clipboard.writeText(value);
+    manualCopy.hidden = true;
+    status.textContent = "已複製購買清單";
+  } catch {
+    manualCopy.value = value;
+    manualCopy.hidden = false;
+    manualCopy.focus();
+    manualCopy.select();
+    status.textContent = "可手動複製下方清單";
+  }
+});
 
-        <div class="prod">
-          <div class="thumb"><img src="原味.jpg" alt="原味饅頭"></div>
-          <div>
-            <h3>原味饅頭（最能吃出功夫）</h3>
-            <p class="meta">什麼都不加，反而最難做。老麵自然甜味，越嚼越香。</p>
-            <div class="chips"><span class="chip">經典款</span><span class="chip">老麵香</span><span class="chip">耐吃不膩</span></div>
-          </div>
-        </div>
+renderList();
+const heroPhotos = [
+ ["assets/c79b56d47c559528.jpg","原味白饅頭","NT$90"],
+ ["assets/591af46e1bf3a1d1.jpg","手炒黑糖老麵饅頭","NT$90"],
+ ["assets/32da59379a9c5213.jpg","起司老麵饅頭","NT$150"]
+];
+document.querySelectorAll("[data-hero]").forEach(button => button.addEventListener("click", () => {
+ const [src,name,price] = heroPhotos[Number(button.dataset.hero)];
+ const img = document.querySelector(".hero figure > img");
+ img.src=src; img.alt="大麥角"+name+"實拍";
+ document.querySelector("#hero-caption").textContent=name+"　"+price+"／6 顆";
+ document.querySelectorAll("[data-hero]").forEach(b => b.setAttribute("aria-pressed", String(b===button)));
+}));
+</script>
 
-        <div class="prod">
-          <div class="thumb"><img src="起司.jpg" alt="起司饅頭"></div>
-          <div>
-            <h3>起司饅頭（孩子大人都愛）</h3>
-            <p class="meta">濃郁起司搭配老麵，蒸熱後香氣特別迷人。</p>
-            <div class="chips"><span class="chip">人氣款</span><span class="chip">濃郁</span><span class="chip">加熱更香</span></div>
-          </div>
-        </div>
-
-        <div class="prod">
-          <div class="thumb"><img src="黑糖.jpg" alt="黑糖饅頭"></div>
-          <div>
-            <h3>黑糖饅頭（自然甜、不膩口）</h3>
-            <p class="meta">溫潤黑糖香，甜而不膩，越吃越順口。</p>
-            <div class="chips"><span class="chip">微甜</span><span class="chip">耐吃</span><span class="chip">安心口味</span></div>
-          </div>
-        </div>
-
-        <div class="prod">
-          <div class="thumb"><img src="蔓越莓.jpg" alt="蔓越莓饅頭"></div>
-          <div>
-            <h3>蔓越莓饅頭（清爽果香）</h3>
-            <p class="meta">微酸果香平衡甜味，清爽不膩，女生最愛。</p>
-            <div class="chips"><span class="chip">清爽系</span><span class="chip">果香</span><span class="chip">人氣口味</span></div>
-          </div>
-        </div>
-
-        <div class="prod">
-          <div class="thumb"><img src="醬香肉包.jpg" alt="醬香肉包"></div>
-          <div>
-            <h3>醬香肉包（正餐系）</h3>
-            <p class="meta">醬香濃郁、內餡飽滿，一顆就很有滿足感。</p>
-            <div class="chips"><span class="chip">飽足感</span><span class="chip">正餐</span><span class="chip">人氣款</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="ctaRow" style="margin-top:14px">
-        <a class="btn primary" href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">查看完整品項（賣貨便）</a>
-        <a class="btn" href="#how">看加熱方式</a>
-      </div>
-    </section>
-
-    <!-- SHIPPING -->
-    <section class="section" id="ship">
-      <h2>購買與配送</h2>
-      <p class="sub">入口網站的任務：讓你一秒找到最直接的購買方式。</p>
-      <div class="cols">
-        <div class="box">
-          <h3>7‑ELEVEN 賣貨便下單</h3>
-          <p class="meta">點下方按鈕進入你的官方賣場，選品項、結帳、指定取貨門市即可。</p>
-          <div class="ctaRow">
-            <a class="btn primary" href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">前往賣場下單</a>
-            <a class="btn" href="#faq">先看常見問題</a>
-          </div>
-          <p class="note" style="margin-top:10px">※ 實際到貨與取件規則以賣貨便頁面公告為準。</p>
-        </div>
-        <div class="box">
-          <h3>保存方式</h3>
-          <ul class="list">
-            <li>冷凍保存為主（建議）。</li>
-            <li>拆封後請盡快食用，避免反覆退冰影響口感。</li>
-            <li>若你有固定保存天數／製造日期標示規格，可放在此區塊。</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SOCIAL PROOF -->
-    <section class="section" id="proof">
-      <h2>回購的人最常說什麼？</h2>
-      <p class="sub">你可以把客人留言/截圖整理後貼在這裡（入口網站非常加分）。</p>
-      <div class="cols">
-        <div class="box">
-          <h3>客人回饋（示例）</h3>
-          <ul class="list">
-            <li>「冷凍蒸一蒸就像現做的，太方便了。」</li>
-            <li>「原味很耐吃，越嚼越香。」</li>
-            <li>「不甜不膩，早餐吃很舒服。」</li>
-          </ul>
-          <p class="note">（這裡可換成你真實的聊天截圖或小紅書留言精選。）</p>
-        </div>
-        <div class="box">
-          <h3>品牌工藝（示例）</h3>
-          <ul class="list">
-            <li>老麵本體與發酵狀態照片</li>
-            <li>竹蒸籠蒸製過程照片</li>
-            <li>切面近拍與蒸氣短影片</li>
-          </ul>
-          <p class="note">（你先拍素材，我們團隊會幫你挑「最像品牌」的版本放上。）</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="section" id="faq">
-      <h2>常見問題</h2>
-      <p class="sub">入口網站的重點：把買家卡住的疑問一次解決。</p>
-      <div class="faq">
-        <details open>
-          <summary>第一次買，建議從哪個口味開始？</summary>
-          <p>最保險：原味無糖老麵饅頭＋五穀雜糧。先確認你喜歡的口感，再加購甜口味（黑糖／芝麻／桂圓等）。</p>
-        </details>
-        <details>
-          <summary>冷凍饅頭會不會變乾？</summary>
-          <p>建議「不解凍直接蒸」，並確保蒸到熱透。想更穩：冷凍後切半再蒸，熱透更快、口感更均勻。</p>
-        </details>
-        <details>
-          <summary>我想團購／大量訂購可以嗎？</summary>
-          <p>可以。請到「聯絡我們」留下需求（品項、數量、希望到貨時間），我們會回覆可行方案。</p>
-        </details>
-        <details>
-          <summary>我怕被詐騙，怎麼確認是官方連結？</summary>
-          <p>請認明 7‑ELEVEN 賣貨便官方網域 myship.7-11.com.tw；不提供身分證號、銀行帳號等敏感個資給不明訊息。</p>
-        </details>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section" id="contact">
-      <h2>聯絡我們</h2>
-      <p class="sub">想合作、團購、或有任何口味問題，都可以直接找我們。</p>
-      <div class="cols">
-        <div class="box">
-          <h3>快速入口</h3>
-          <div class="mini">
-            <a href="https://myship.7-11.com.tw/general/detail/GM2512190462856" target="_blank" rel="noopener">7-ELEVEN 賣貨便下單</a>
-            <a href="https://xhslink.com/m/6jwKWLy5JOj" target="_blank" rel="noopener">小紅書（看更多日常）</a>
-            <a href="https://www.instagram.com/tuabehkak/" target="_blank" rel="noopener">IG / Reels：@tuabehkak</a>
-            <a href="https://lin.ee/kk100kk100" target="_blank" rel="noopener">LINE 官方帳號（@kk100kk100）</a>
-          </div>
-          <div class="hr"></div>
-          <p class="note">你把社群連結貼進來後，這個入口網站就會變成「所有流量的總集合」。</p>
-        </div>
-        <div class="box">
-          <h3>店家資訊（請填入你的正式資料）</h3>
-          <ul class="list">
-            <li><b>品牌：</b>大麥角饅頭</li>
-            <li><b>所在地：</b>台中市西屯區寧漢三街16號</li>
-            <li><b>電話：</b>04-23160986／手機 0972-053-182</li>
-            <li><b>客服時間：</b>10:00–19:00（週一～週五）</li>
-            <li><b>Email：</b>cafats100@yahoo.com.tw</li>
-          </ul>
-          <p class="note">若你不想公開電話，可改成只放 LINE／表單。</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="footer">
-      <div class="hr"></div>
-      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
-        <div>© <span id="y"></span> 大麥角饅頭｜入口型網站</div>
-        <div>關鍵字：老麵饅頭｜冷凍早餐｜無添加｜台中</div>
-      </div>
-    </section>
-  </main>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
